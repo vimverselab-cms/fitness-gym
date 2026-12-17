@@ -1,0 +1,16 @@
+{
+  "name": "Gym & Fitness Club in Dhaka",
+  "tagline": "",
+  "logo": {
+    "src": "/favicon.svg",
+    "alt": "Gym & Fitness Club in Dhaka",
+    "title": null,
+    "width": 32,
+    "height": 32,
+    "loading": "eager"
+  },
+  "email": "",
+  "phone": "",
+  "address": "",
+  "social": []
+}

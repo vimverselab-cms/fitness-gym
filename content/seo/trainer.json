@@ -1,0 +1,26 @@
+{
+  "title": "Coach profile — Strength, Conditioning & Personal Training",
+  "description": "Meet the IRONVOLT coaching team. Strength, conditioning, yoga and dance fitness coaches with certified personal-training packages in Banani, Dhaka.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1567013127542-490d757e51fc?auto=format&fit=crop&w=1200&q=80",
+  "imageAlt": null,
+  "og": {
+    "title": "Meet your coach at IRONVOLT",
+    "description": "Certifications, specialities, weekly classes and personal-training packages. Book a PT session on WhatsApp.",
+    "type": "profile"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": null,
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#0A0A0A\">"
+  ]
+}

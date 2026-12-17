@@ -1,0 +1,357 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "image1": {
+    "src": "/assets/img/logo.svg",
+    "alt": "",
+    "title": null,
+    "width": 38,
+    "height": 38,
+    "loading": "eager"
+  },
+  "text1": "IRONVOLT",
+  "text2": "Strength Lab",
+  "link2": {
+    "text": "Plans",
+    "href": "/#plans",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Classes",
+    "href": "/#classes",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Schedule",
+    "href": "/#schedule",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Trainers",
+    "href": "/#trainers",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Shop",
+    "href": "/#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "BMI",
+    "href": "/#bmi",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text3": "0",
+  "link8": {
+    "text": "Join now",
+    "href": "/#plans",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "image2": {
+    "src": "/assets/img/logo.svg",
+    "alt": "",
+    "title": null,
+    "width": 38,
+    "height": 38,
+    "loading": "eager"
+  },
+  "text4": "IRONVOLT",
+  "text5": "Strength Lab",
+  "text6": "01",
+  "text7": "Plans",
+  "text8": "02",
+  "text9": "Classes",
+  "text10": "03",
+  "text11": "Schedule",
+  "text12": "04",
+  "text13": "Trainers",
+  "text14": "05",
+  "text15": "Shop",
+  "text16": "06",
+  "text17": "BMI",
+  "link9": {
+    "text": "Join now",
+    "href": "/#plans",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link10": {
+    "text": "Book a free trial",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link11": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link12": {
+    "text": "Trainers",
+    "href": "/#trainers",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text18": "Profile",
+  "image3": {
+    "src": "/assets/img/fallback.svg",
+    "alt": "IRONVOLT coach portrait",
+    "title": null,
+    "width": 900,
+    "height": 1125,
+    "loading": "eager"
+  },
+  "text19": "IRONVOLT Coach",
+  "text20": "Years coaching",
+  "text21": "Coach profile",
+  "text22": "Your coach",
+  "text23": "Pick a coach from the team page to see their certifications, timetable and personal-training packages.",
+  "link13": {
+    "text": "See PT packages",
+    "href": "#pt-packages",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link14": {
+    "text": "All coaches",
+    "href": "/#trainers",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text24": "The approach",
+  "text25": "How they",
+  "text26": "coach.",
+  "text27": "Every coach starts with an assessment: movement quality, training history and what your week actually looks like.",
+  "text28": "Certifications",
+  "text29": "On the timetable",
+  "text30": "Weekly",
+  "text31": "classes.",
+  "text32": "Loading the timetable…",
+  "text33": "Members can reserve classes free on WhatsApp. Non-members can join with a day pass.",
+  "text34": "One-to-one",
+  "text35": "Personal",
+  "text36": "training.",
+  "text37": "Private coaching, programmed around your schedule. Every package includes an assessment, a written plan and form checks on every session.",
+  "text38": "Sessions expire after 12 weeks.",
+  "text39": "Prices are per package, not per session. Admission and membership are billed separately.",
+  "text40": "The team",
+  "text41": "Other",
+  "text42": "coaches.",
+  "text43": "404",
+  "text44": "That coach isn’t on the floor.",
+  "text45": "The profile link may be old, or the coach has moved on. Meet the current team — they are all certified, insured and very good at their jobs.",
+  "link15": {
+    "text": "Meet the coaches",
+    "href": "/#trainers",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link16": {
+    "text": "See memberships",
+    "href": "/#plans",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text46": "PT package",
+  "text47": "Add PT",
+  "text48": "Site footer",
+  "image4": {
+    "src": "/assets/img/logo.svg",
+    "alt": "",
+    "title": null,
+    "width": 38,
+    "height": 38,
+    "loading": "eager"
+  },
+  "text49": "IRONVOLT",
+  "text50": "Strength Lab",
+  "text51": "A strength-first gym in Banani, Dhaka. Honest coaching, proper equipment and a room where showing up matters more than looking the part.",
+  "text52": "The gym",
+  "link17": {
+    "text": "Memberships",
+    "href": "/#plans",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "Group classes",
+    "href": "/#classes",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Weekly schedule",
+    "href": "/#schedule",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "Trainers",
+    "href": "/#trainers",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Supplement shop",
+    "href": "/#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "BMI calculator",
+    "href": "/#bmi",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text53": "Help",
+  "link23": {
+    "text": "Membership rules",
+    "href": "/policy#membership",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Freeze policy",
+    "href": "/policy#freeze",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "Shop delivery",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "Refunds & returns",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "FAQ",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link28": {
+    "text": "Free trial",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text54": "Find us",
+  "text55": "Opening hours",
+  "text56": "01",
+  "text57": "Pick a plan",
+  "text58": "Membership, PT or gear",
+  "text59": "02",
+  "text60": "Checkout",
+  "text61": "Tell us your goal and start date",
+  "text62": "03",
+  "text63": "Send on WhatsApp",
+  "text64": "We confirm availability manually",
+  "text65": "04",
+  "text66": "Show up",
+  "text67": "First session and floor induction",
+  "text68": "Offers land on WhatsApp first.",
+  "text69": "Free trial slots, class changes and member-only pricing.",
+  "link29": {
+    "text": "Get offers on WhatsApp",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text70": "IRONVOLT",
+  "text71": "2026",
+  "text72": "IRONVOLT",
+  "text73": ". All rights reserved.",
+  "link30": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link32": {
+    "text": "Membership",
+    "href": "/policy#membership",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link33": {
+    "text": "Freeze",
+    "href": "/policy#freeze",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link34": {
+    "text": "Refunds",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link35": {
+    "text": "Delivery",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text74": "bKash",
+  "text75": "Nagad",
+  "text76": "Cash",
+  "text77": "Card",
+  "text78": "Back to top"
+}

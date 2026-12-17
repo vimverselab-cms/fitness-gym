@@ -1,0 +1,388 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "image1": {
+    "src": "/assets/img/logo.svg",
+    "alt": "",
+    "title": null,
+    "width": 38,
+    "height": 38,
+    "loading": "eager"
+  },
+  "text1": "IRONVOLT",
+  "text2": "Strength Lab",
+  "link2": {
+    "text": "Plans",
+    "href": "/#plans",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Classes",
+    "href": "/#classes",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Schedule",
+    "href": "/#schedule",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Trainers",
+    "href": "/#trainers",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Shop",
+    "href": "/#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "BMI",
+    "href": "/#bmi",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text3": "0",
+  "link8": {
+    "text": "Join now",
+    "href": "/#plans",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "image2": {
+    "src": "/assets/img/logo.svg",
+    "alt": "",
+    "title": null,
+    "width": 38,
+    "height": 38,
+    "loading": "eager"
+  },
+  "text4": "IRONVOLT",
+  "text5": "Strength Lab",
+  "text6": "01",
+  "text7": "Plans",
+  "text8": "02",
+  "text9": "Classes",
+  "text10": "03",
+  "text11": "Schedule",
+  "text12": "04",
+  "text13": "Trainers",
+  "text14": "05",
+  "text15": "Shop",
+  "text16": "06",
+  "text17": "BMI",
+  "link9": {
+    "text": "Join now",
+    "href": "/#plans",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link10": {
+    "text": "Book a free trial",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link11": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text18": "Checkout",
+  "text19": "One last step",
+  "text20": "Lock in your",
+  "text21": "first session.",
+  "text22": "Tell us who you are and when you want to start. We will open WhatsApp with a ready-to-send summary —",
+  "text23": "nothing is charged online",
+  "text24": ", and nothing is confirmed until you press send.",
+  "text25": "1",
+  "text26": "Member details",
+  "text27": "Required *",
+  "text28": "Details from your last visit are filled in.",
+  "text29": "Clear saved details",
+  "text30": "Full name",
+  "text31": "Please enter your full name.",
+  "text32": "WhatsApp number",
+  "text33": "Enter a valid 11-digit number starting with 01.",
+  "text34": "We only use this to confirm your membership.",
+  "text35": "Age",
+  "text36": "Enter an age between 12 and 90.",
+  "text37": "Gender",
+  "text38": "Select",
+  "text39": "Male",
+  "text40": "Female",
+  "text41": "Other",
+  "text42": "Please choose an option.",
+  "text43": "Preferred start",
+  "text44": "Choose today or a future date.",
+  "text45": "Fitness goal",
+  "text46": "Lose weight",
+  "text47": "Build muscle",
+  "text48": "Stay fit",
+  "text49": "Improve endurance",
+  "text50": "Preferred time",
+  "text51": "Morning · 6am–12pm",
+  "text52": "Evening · 4pm–11pm",
+  "text53": "Health notes",
+  "text54": "(optional)",
+  "text55": "2",
+  "text56": "Delivery address",
+  "text57": "Products in bag",
+  "text58": "Street address",
+  "text59": "Please enter your delivery address.",
+  "text60": "Area",
+  "text61": "Please enter your area.",
+  "text62": "District",
+  "text63": "Select district",
+  "text64": "Dhaka",
+  "text65": "Chattogram",
+  "text66": "Sylhet",
+  "text67": "Khulna",
+  "text68": "Rajshahi",
+  "text69": "Barishal",
+  "text70": "Rangpur",
+  "text71": "Mymensingh",
+  "text72": "Other",
+  "text73": "Please select a district.",
+  "text74": "Delivery zone",
+  "text75": "Inside Dhaka ·",
+  "text76": "Outside Dhaka ·",
+  "text77": "Orders usually leave the gym within one working day. Payment is on delivery or at reception.",
+  "text78": "3",
+  "text79": "Confirm on WhatsApp",
+  "text80": "Manual confirmation",
+  "text81": "Nothing is charged online and no slot is held automatically. When you tap",
+  "text82": "Confirm on WhatsApp",
+  "text83": ", we open a chat with your full summary. Press send there — the front desk will confirm availability, payment method and your first session.",
+  "text84": "Requests are answered 8am–10pm. Bring your phone number on your first visit.",
+  "text85": "Order summary",
+  "text86": "0 items",
+  "text87": "Your bag is empty.",
+  "text88": "Add a membership, a personal-training package or some gear first. Then this page builds your WhatsApp request automatically.",
+  "link12": {
+    "text": "Browse plans",
+    "href": "/#plans",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link13": {
+    "text": "Shop supplements",
+    "href": "/#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text89": "Request ready.",
+  "text90": "We opened WhatsApp with your full summary.",
+  "text91": "Press send there",
+  "text92": "and our team will confirm your membership, PT package or delivery manually. No payment has been taken.",
+  "link14": {
+    "text": "Open WhatsApp again",
+    "href": "#",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "link15": {
+    "text": "Back to the gym",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text93": "Your bag has been cleared. Member details stay saved on this device for next time. Need to change something? Reply in the same WhatsApp chat.",
+  "text94": "Site footer",
+  "image3": {
+    "src": "/assets/img/logo.svg",
+    "alt": "",
+    "title": null,
+    "width": 38,
+    "height": 38,
+    "loading": "eager"
+  },
+  "text95": "IRONVOLT",
+  "text96": "Strength Lab",
+  "text97": "A strength-first gym in Banani, Dhaka. Honest coaching, proper equipment and a room where showing up matters more than looking the part.",
+  "text98": "The gym",
+  "link16": {
+    "text": "Memberships",
+    "href": "/#plans",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "Group classes",
+    "href": "/#classes",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "Weekly schedule",
+    "href": "/#schedule",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Trainers",
+    "href": "/#trainers",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "Supplement shop",
+    "href": "/#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "BMI calculator",
+    "href": "/#bmi",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text99": "Help",
+  "link22": {
+    "text": "Membership rules",
+    "href": "/policy#membership",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Freeze policy",
+    "href": "/policy#freeze",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Shop delivery",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "Refunds & returns",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "FAQ",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "Free trial",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text100": "Find us",
+  "text101": "Opening hours",
+  "text102": "01",
+  "text103": "Pick a plan",
+  "text104": "Membership, PT or gear",
+  "text105": "02",
+  "text106": "Checkout",
+  "text107": "Tell us your goal and start date",
+  "text108": "03",
+  "text109": "Send on WhatsApp",
+  "text110": "We confirm availability manually",
+  "text111": "04",
+  "text112": "Show up",
+  "text113": "First session and floor induction",
+  "text114": "Offers land on WhatsApp first.",
+  "text115": "Free trial slots, class changes and member-only pricing.",
+  "link28": {
+    "text": "Get offers on WhatsApp",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text116": "IRONVOLT",
+  "text117": "2026",
+  "text118": "IRONVOLT",
+  "text119": ". All rights reserved.",
+  "link29": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "Membership",
+    "href": "/policy#membership",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link32": {
+    "text": "Freeze",
+    "href": "/policy#freeze",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link33": {
+    "text": "Refunds",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link34": {
+    "text": "Delivery",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text120": "bKash",
+  "text121": "Nagad",
+  "text122": "Cash",
+  "text123": "Card",
+  "text124": "Back to top"
+}

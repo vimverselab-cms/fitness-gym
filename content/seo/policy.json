@@ -1,0 +1,26 @@
+{
+  "title": "Policies — membership, privacy, refunds & delivery",
+  "description": "IRONVOLT gym policies: membership rules, freeze policy, privacy, terms, refunds and returns, class booking and supplement delivery in Dhaka.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=1200&q=80",
+  "imageAlt": null,
+  "og": {
+    "title": "IRONVOLT policies — the fine print, in plain language",
+    "description": "Membership rules, freezes, privacy, refunds, returns and delivery for our Banani gym and supplement shop.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": null,
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#0A0A0A\">"
+  ]
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="IRONVOLT bolt mark">
+  <rect width="48" height="48" rx="11" fill="#FF3B30"/>
+  <path d="M48 35.5 36 48H11L48 11v24.5Z" fill="#D42A21" opacity=".55"/>
+  <path d="M28.4 5.5 11.5 27.2h9.8L19.2 42.5 36.5 20h-10.1l2-14.5Z" fill="#0A0A0A"/>
+  <circle cx="37.5" cy="9.5" r="2.6" fill="#C6FF3D"/>
+</svg>

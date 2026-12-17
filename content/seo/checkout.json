@@ -1,0 +1,26 @@
+{
+  "title": "Join the gym — membership sign-up & supplement order",
+  "description": "Complete your IRONVOLT membership or supplement order. Enter your details, choose a start date and confirm on WhatsApp. Nothing is charged online — the gym confirms manually.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1200&q=80",
+  "imageAlt": null,
+  "og": {
+    "title": "Join IRONVOLT — one last step",
+    "description": "Tell us your goal and start date. We will confirm your membership, PT package or supplement order on WhatsApp.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": null,
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#0A0A0A\">"
+  ]
+}
